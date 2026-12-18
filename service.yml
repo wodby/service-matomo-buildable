@@ -4,7 +4,7 @@ icon: matomo
 title: Matomo (buildable)
 from: matomo
 fromVersionConstraint: "^3.0.0"
-fromVersion: "3.2.5"
+fromVersion: "3.2.6"
 guidance: GUIDANCE.md
 
 labels:
@@ -15,8 +15,8 @@ labels:
 # repository pins in .matomo-version.
 options:
 - version: '8.4'
-  tag: 8.4-r9
-  digest: sha256:e356f0a50b245a8fae12a81c69b319198813e18bc166fc424b6019e2c23f9884
+  tag: 8.4-r10
+  digest: sha256:aa91df15e62bc23ea756666040f1b6b3f6a6acfb731bd167ef04e054b51c6e98
   default: true
 
 build:
